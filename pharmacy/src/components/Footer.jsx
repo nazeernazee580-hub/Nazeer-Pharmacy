@@ -107,7 +107,7 @@ export function Footer() {
             </h4>
             <p className="flex items-start gap-2.5 text-sm text-slate-400">
               <MapPin className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-              <span>42 HealthTech Plaza, MG Road, Bengaluru, Karnataka 560001</span>
+              <span>Ravindra Nagar, Hyderabad, 500032</span>
             </p>
             <p className="flex items-center gap-2.5 text-sm text-slate-400">
               <Phone className="w-4 h-4 text-emerald-400 shrink-0" />
